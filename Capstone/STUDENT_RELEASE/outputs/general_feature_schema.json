@@ -1,0 +1,60 @@
+{
+    "dataset": "General measurements dataset",
+    "source": "C:\\Users\\safwa\\Documents\\Charlotte26\\module 2\\Charlotte-week11-python\\Capstone\\STUDENT_RELEASE\\data\\general_measurements_PUBLIC_DERIVED.csv",
+    "metadata_source": "C:\\Users\\safwa\\Documents\\Charlotte26\\module 2\\Charlotte-week11-python\\Capstone\\STUDENT_RELEASE\\data\\site_metadata_SYNTHETIC.json",
+    "metadata_join_key": "lab_site",
+    "metadata_join_method": "Left join; unmatched metadata retained and flagged",
+    "numerical_features": [
+        "mean_radius",
+        "mean_texture",
+        "mean_perimeter",
+        "mean_area",
+        "area_per_radius_sq",
+        "texture_perimeter_ratio"
+    ],
+    "categorical_features": [
+        "lab_site",
+        "instrument",
+        "region"
+    ],
+    "engineered_features": {
+        "area_per_radius_sq": "mean_area / (mean_radius ** 2)",
+        "texture_perimeter_ratio": "mean_texture / mean_perimeter"
+    },
+    "cleaning_decisions": {
+        "invalid_mean_area": "Zero or negative values excluded from modelling",
+        "missing_values": "Numerical median and categorical most-frequent imputation",
+        "outliers": "IQR candidates flagged; not automatically removed",
+        "invalid_denominators": "Engineered feature set to missing when denominator is not positive"
+    },
+    "preprocessing": {
+        "numerical": "Median imputation and StandardScaler",
+        "categorical": "Most-frequent imputation and OneHotEncoder",
+        "data_leakage_prevention": "Preprocessor fitted on training data only"
+    },
+    "split": {
+        "test_size": 0.2,
+        "random_state": 42,
+        "training_records": 143,
+        "testing_records": 36,
+        "valid_records": 179
+    },
+    "output_columns": [
+        "sample_id",
+        "numerical__mean_radius",
+        "numerical__mean_texture",
+        "numerical__mean_perimeter",
+        "numerical__mean_area",
+        "numerical__area_per_radius_sq",
+        "numerical__texture_perimeter_ratio",
+        "categorical__lab_site_EAST",
+        "categorical__lab_site_NORTH",
+        "categorical__lab_site_WEST",
+        "categorical__instrument_SCAN_A",
+        "categorical__instrument_SCAN_B",
+        "categorical__region_Region_1",
+        "categorical__region_Region_2",
+        "categorical__region_Region_3"
+    ],
+    "limitation": "Derived features are for educational analysis and do not establish clinical validity."
+}
