@@ -1,0 +1,19 @@
+timestamp,well_id,depth_m,pressure_psi,temperature_f,flow_bpd,depth_match,missing_pressure,missing_temperature,missing_flow,unmatched_depth,missing_las_temperature
+2026-09-01 00:00:00,DEMO_WELL_11,1450,3032.0,184.0,400,True,False,False,False,False,False
+2026-09-01 04:00:00,DEMO_WELL_11,1451,3073.0,184.65,403,True,False,False,False,False,False
+2026-09-01 08:00:00,DEMO_WELL_11,1452,3114.0,185.3,406,True,False,False,False,False,False
+2026-09-01 12:00:00,DEMO_WELL_11,1453,3101.0,185.95,409,True,False,False,False,False,False
+2026-09-01 16:00:00,DEMO_WELL_11,1454,3142.0,186.6,412,True,False,False,False,False,False
+2026-09-01 20:00:00,DEMO_WELL_11,1455,,187.25,415,True,True,False,False,False,False
+2026-09-02 00:00:00,DEMO_WELL_11,1456,3170.0,187.9,418,True,False,False,False,False,False
+2026-09-02 04:00:00,DEMO_WELL_11,1457,3211.0,188.55,421,True,False,False,False,False,False
+2026-09-02 08:00:00,DEMO_WELL_11,1450,3252.0,189.2,424,True,False,False,False,False,False
+2026-09-02 12:00:00,DEMO_WELL_11,1451,3239.0,189.85,427,True,False,False,False,False,False
+2026-09-02 16:00:00,DEMO_WELL_11,1452,3280.0,190.5,430,True,False,False,False,False,False
+2026-09-02 20:00:00,DEMO_WELL_11,1453,3321.0,191.15,433,True,False,False,False,False,False
+2026-09-03 00:00:00,DEMO_WELL_11,1454,3308.0,191.8,436,True,False,False,False,False,False
+2026-09-03 04:00:00,DEMO_WELL_11,1499,3349.0,192.45,439,False,False,False,False,True,False
+2026-09-03 08:00:00,DEMO_WELL_11,1456,3390.0,193.1,442,True,False,False,False,False,False
+2026-09-03 12:00:00,DEMO_WELL_11,1457,3377.0,193.75,445,True,False,False,False,False,False
+2026-09-03 16:00:00,DEMO_WELL_11,1450,3418.0,194.4,448,True,False,False,False,False,False
+2026-09-03 20:00:00,DEMO_WELL_11,1451,3459.0,195.05,451,True,False,False,False,False,False
